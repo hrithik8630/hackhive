@@ -1,0 +1,96 @@
+.role-login-wrap {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top right, #ddf4ff, #f7f7f2 50%, #fdf1df 100%);
+    padding: 1rem;
+}
+
+.role-login-card {
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    border: 1px solid #e4dfd1;
+    border-radius: 14px;
+    padding: 2rem;
+    box-shadow: 0 12px 32px rgba(37, 57, 84, 0.12);
+}
+
+.role-login-card h1 {
+    margin: 0;
+    color: #133a5e;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: #5f6f81;
+    margin-top: 0.4rem;
+    margin-bottom: 1.2rem;
+}
+
+.role-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.role-tabs button {
+    border: 1px solid #c2ceda;
+    background: #f6fbff;
+    color: #15456c;
+    border-radius: 8px;
+    padding: 0.7rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.role-tabs button.active {
+    background: #0e6ba8;
+    color: #ffffff;
+    border-color: #0e6ba8;
+}
+
+.login-error {
+    background: #ffe8e5;
+    color: #8d2c1c;
+    border: 1px solid #f7c2b8;
+    border-radius: 8px;
+    padding: 0.6rem 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.login-form {
+    display: grid;
+    gap: 0.65rem;
+}
+
+.login-form label {
+    font-weight: 600;
+    color: #274d6d;
+}
+
+.login-form input,
+.login-form select {
+    border: 1px solid #c9d4df;
+    border-radius: 8px;
+    padding: 0.65rem 0.7rem;
+    font-size: 1rem;
+}
+
+.login-form button {
+    margin-top: 0.6rem;
+    background: #f4a259;
+    color: #17233b;
+    border: none;
+    border-radius: 10px;
+    padding: 0.8rem;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background: #ee9241;
+}

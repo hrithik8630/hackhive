@@ -1,0 +1,67 @@
+.doctor-appt-wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 1.4rem;
+}
+
+.doctor-appt-header {
+    background: linear-gradient(120deg, #123a6c, #2f6d8f);
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 1.1rem 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+.doctor-appt-header h2 {
+    margin: 0;
+}
+
+.doctor-appt-header p {
+    margin: 0.4rem 0 0.9rem;
+}
+
+.doctor-appt-header button {
+    border: none;
+    background: #ffd166;
+    color: #1a2c3d;
+    border-radius: 8px;
+    padding: 0.55rem 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.error-text {
+    color: #a2331d;
+}
+
+.empty-state {
+    border: 1px dashed #9caec1;
+    border-radius: 10px;
+    color: #31506c;
+    background: #f5fbff;
+    padding: 0.9rem;
+}
+
+.doctor-appt-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 0.9rem;
+}
+
+.doctor-appt-card {
+    background: #ffffff;
+    border: 1px solid #dde5ed;
+    border-radius: 10px;
+    padding: 0.9rem;
+    box-shadow: 0 5px 14px rgba(16, 54, 92, 0.08);
+}
+
+.doctor-appt-card h3 {
+    margin: 0 0 0.6rem;
+    color: #14395b;
+}
+
+.doctor-appt-card p {
+    margin: 0.35rem 0;
+    color: #33485c;
+}
